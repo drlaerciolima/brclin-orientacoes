@@ -97,7 +97,7 @@ header h1{margin:0 0 .3rem;font-size:1.65rem;line-height:1.2;text-shadow:0 1px 8
   var linhas=[];
   function add(t,b){linhas.push({t:t,b:!!b});}
   add('Br Clin — Comprovante de ciência prévia',true);add('');
-  add('Nome completo: '+d.nome);add('Procedimento: '+d.proc);add('Versão: 1.0, dezembro de 2026');add('Data e hora: '+d.dataHora);add('');
+  add('Nome completo: '+d.nome);add('Procedimento: '+d.proc);add('Versão: 1.1, dezembro de 2026');add('Data e hora: '+d.dataHora);add('');
   add('Itens lidos e confirmados:',true);
   d.confirmados.split('\n').forEach(function(x){add(x);});
   if(d.duvidas.length){add('');add('Itens com dúvidas para esclarecer presencialmente:',true);d.duvidas.forEach(function(c){add('• '+c.getAttribute('data-item'));});}
