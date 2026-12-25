@@ -19,28 +19,40 @@ header h1{margin:0 0 .3rem;font-size:1.65rem;line-height:1.2;text-shadow:0 1px 8
 .hub a.card{display:block;background:#fff;border:1px solid var(--borda);border-radius:14px;padding:1rem 1.15rem;margin-bottom:.7rem;text-decoration:none;font-weight:650;color:var(--azul)}
 .hub a.card small{display:block;font-weight:400;margin-top:.2rem}
 @media(min-width:700px){header .hero{min-height:400px}header h1{font-size:2rem}}
+.busca{width:100%;padding:.9rem 1rem;border:1px solid var(--borda);border-radius:12px;font-size:1rem;margin-bottom:1rem;background:#fff}
+.destaques{display:grid;grid-template-columns:1fr;gap:.7rem;margin-bottom:1.2rem}.destaques a.card{margin:0;padding:1.25rem 1.2rem;font-size:1.12rem;border:2px solid var(--dourado);box-shadow:0 4px 14px rgba(20,48,77,.08)}
+.hub a.card.compacto{padding:.75rem .95rem;font-size:.96rem;margin-bottom:.5rem}
+@media(min-width:560px){.destaques{grid-template-columns:1fr 1fr}}
 </style></head><body>
 <header><div class="topo"><img class="logo" src="assets/logo-brclin-branco.png" alt="Br Clin"></div><div class="hero" style="background-image:url('assets/casal.jpg');background-position:center 20%"><div class="hero-texto"><div class="filete"></div><h1>Orientações ao paciente</h1><p>Br Clin · Macapá · Versão 1.0 · dezembro de 2026</p></div></div></header>
-<main class="hub"><div class="aviso">Escolha o seu procedimento, leia as orientações item a item e envie o registro de ciência prévia pelo WhatsApp para a recepção conferir e anexar ao prontuário. Na clínica, a equipe fará o reforço presencial e colherá a assinatura oficial do TCLE quando exigida para o seu caso. Nenhum dado é armazenado neste site.</div>
-<a class="card" href="siso.html">Cirurgia de siso<small>Parestesia, fratura mandibular e proteção de 4 a 6 semanas</small></a>
-<a class="card" href="implante.html">Implante dentário<small>Osseointegração e cuidados pós-operatórios</small></a>
-<a class="card" href="dtm-muscular.html">DTM muscular — Método Consciente<small>Postura de repouso, exercícios e placa de bruxismo</small></a>
-<a class="card" href="dtm-articular.html">DTM articular — Método Consciente<small>Proteção da ATM e abertura controlada</small></a>
-<a class="card" href="dtm-mista.html">DTM mista — Método Consciente<small>Protocolo combinado muscular e articular</small></a>
-<a class="card" href="orto-alinhadores.html">Alinhadores invisíveis<small>Uso de 20 a 22 horas e higienização</small></a>
-<a class="card" href="orto-convencional.html">Ortodontia convencional<small>Alimentação, higiene e peças soltas</small></a>
-<a class="card" href="orto-estetico.html">Ortodontia estética<small>Manchas, bráquetes cerâmicos e higiene</small></a>
-<a class="card" href="hof-botox-preenchimento.html">Botox e preenchimento — HOF<small>Primeiras horas, retorno e sinais de alerta</small></a>
-<a class="card" href="endodontia.html">Endodontia — pós-canal<small>Provisório, sensibilidade e restauração definitiva</small></a>
-<a class="card" href="sedacao.html">Sedação consciente leve<small>Acompanhante, jejum e restrições de 24 horas</small></a>
+<main class="hub"><div class="aviso">Escolha o seu procedimento, leia as orientações item a item e envie o registro de ciência prévia pelo WhatsApp para a recepção conferir e anexar ao prontuário. Na clínica, a equipe fará o reforço presencial e colherá a assinatura oficial do TCLE quando exigida para o seu caso. Nenhum dado é armazenado neste site.</div><input class="busca" id="busca-procedimento" type="search" placeholder="Buscar procedimento…" aria-label="Buscar procedimento">
+<h2 style="color:var(--azul)">Procedimentos em destaque</h2>
+<div class="destaques"><a class="card" href="siso.html">Cirurgia de siso<small>Parestesia, fratura mandibular e proteção de 4 a 6 semanas</small></a><a class="card" href="implante.html">Implante dentário<small>Osseointegração e cuidados pós-operatórios</small></a><a class="card" href="dtm-muscular.html">DTM muscular — Método Consciente<small>Postura de repouso, exercícios e placa de bruxismo</small></a><a class="card" href="orto-alinhadores.html">Alinhadores invisíveis<small>Uso de 20 a 22 horas e higienização</small></a></div>
+
+
+
+
+<section><h2>Pós-procedimento: confirmação em casa</h2><p>Já fez o procedimento? Releia os cuidados em casa, confirme item a item e envie o comprovante pelo WhatsApp à recepção.</p></section>
+<a class="card compacto" href="pos-siso.html">Pós-operatório · Cirurgia de siso<small>Gelo, alimentação, retorno e sinais de alerta</small></a>
+<a class="card compacto" href="pos-implante.html">Pós-operatório · Implante dentário<small>Osseointegração, alimentação, higiene e sinais de alerta</small></a>
+<a class="card compacto" href="pos-endodontia.html">Pós-procedimento · Endodontia (canal)<small>Provisório, sensibilidade e restauração definitiva</small></a>
+<a class="card compacto" href="pos-sedacao.html">Pós-procedimento · Sedação consciente leve<small>Acompanhante, repouso e restrições de 24 horas</small></a>
+<a class="card compacto" href="dtm-articular.html">DTM articular — Método Consciente<small>Proteção da ATM e abertura controlada</small></a>
+<a class="card compacto" href="dtm-mista.html">DTM mista — Método Consciente<small>Protocolo combinado muscular e articular</small></a>
+
+<a class="card compacto" href="orto-convencional.html">Ortodontia convencional<small>Alimentação, higiene e peças soltas</small></a>
+<a class="card compacto" href="orto-estetico.html">Ortodontia estética<small>Manchas, bráquetes cerâmicos e higiene</small></a>
+<a class="card compacto" href="hof-botox-preenchimento.html">Botox e preenchimento — HOF<small>Primeiras horas, retorno e sinais de alerta</small></a>
+<a class="card compacto" href="endodontia.html">Endodontia — pós-canal<small>Provisório, sensibilidade e restauração definitiva</small></a>
+<a class="card compacto" href="sedacao.html">Sedação consciente leve<small>Acompanhante, jejum e restrições de 24 horas</small></a>
 <section><h2>Recuperação de pacientes</h2><p>Ficou alguma dúvida depois da sua avaliação? Guias acolhedores, sem pressão, para reler com calma e conversar com a recepção.</p></section>
-<a class="card" href="recuperacao/recuperacao-implante.html">Recuperação · Implante dentário<small>Dúvidas depois da avaliação, etapas e acompanhamento</small></a>
-<a class="card" href="recuperacao/recuperacao-dtm.html">Recuperação · DTM — Método Consciente<small>Dor na mandíbula, bruxismo e acompanhamento</small></a>
-<a class="card" href="recuperacao/recuperacao-profilaxia.html">Recuperação · Profilaxia<small>Prevenção, saúde gengival e manutenção</small></a>
-<a class="card" href="recuperacao/recuperacao-clareamento.html">Recuperação · Clareamento<small>Segurança, sensibilidade controlada e acompanhamento</small></a>
-<a class="card" href="recuperacao/recuperacao-endodontia.html">Recuperação · Endodontia<small>Salvar o dente e concluir a restauração definitiva</small></a>
-<a class="card" href="recuperacao/recuperacao-ortodontia.html">Recuperação · Ortodontia<small>Alinhadores invisíveis e aparelho convencional com a Dra. Julhine</small></a>
+<a class="card compacto" href="recuperacao/recuperacao-implante.html">Recuperação · Implante dentário<small>Dúvidas depois da avaliação, etapas e acompanhamento</small></a>
+<a class="card compacto" href="recuperacao/recuperacao-dtm.html">Recuperação · DTM — Método Consciente<small>Dor na mandíbula, bruxismo e acompanhamento</small></a>
+<a class="card compacto" href="recuperacao/recuperacao-profilaxia.html">Recuperação · Profilaxia<small>Prevenção, saúde gengival e manutenção</small></a>
+<a class="card compacto" href="recuperacao/recuperacao-clareamento.html">Recuperação · Clareamento<small>Segurança, sensibilidade controlada e acompanhamento</small></a>
+<a class="card compacto" href="recuperacao/recuperacao-endodontia.html">Recuperação · Endodontia<small>Salvar o dente e concluir a restauração definitiva</small></a>
+<a class="card compacto" href="recuperacao/recuperacao-ortodontia.html">Recuperação · Ortodontia<small>Alinhadores invisíveis e aparelho convencional com a Dra. Julhine</small></a>
 <section><h2>Guias Rápidos</h2><p>Central complementar aos sites oficiais, com respostas práticas de leitura rápida. Novos guias só entram após revisão e aprovação prévia.</p></section>
-<a class="card" href="guias/index.html">Guias Rápidos<small>Complemento ao blog oficial, com link para o artigo completo</small></a>
-<a class="card" href="julhine.html">Dra. Julhine Lima<small>Ortodontia, alinhadores invisíveis e implante</small></a>
-<a class="card" href="termos.html">Termos e consentimento<small>Ciência prévia registrada e TCLE oficial: como funcionam</small></a><a class="card" href="cirurgia-oral-menor.html">Cirurgia oral menor<small>Pré e pós-operatório geral</small></a><a class="card" href="pre-pos-sedacao.html">Sedação: pré e pós<small>Preparo, acompanhante e cuidados de 24 horas</small></a><a class="card" href="botox.html">Botox: pré e pós<small>Toxina botulínica, cuidados antes e depois</small></a><a class="card" href="protese-protocolo.html">Prótese fixa e protocolo<small>Adaptação, higiene e manutenção</small></a><a class="card" href="enxerto-osseo.html">Enxerto ósseo<small>Pré e pós-operatório</small></a><a class="card" href="profilaxia-manutencao.html">Profilaxia e manutenção<small>Limpeza, higiene e retorno periódico</small></a></main><footer>Br Clin · Av. Antônio Coelho de Carvalho, 1191, Central, Macapá · WhatsApp da recepção (96) 98146-3313</footer></body></html>
+<a class="card compacto" href="guias/index.html">Guias Rápidos<small>Complemento ao blog oficial, com link para o artigo completo</small></a>
+<a class="card compacto" href="julhine.html">Dra. Julhine Lima<small>Ortodontia, alinhadores invisíveis e implante</small></a>
+<a class="card compacto" href="termos.html">Termos e consentimento<small>Ciência prévia registrada e TCLE oficial: como funcionam</small></a><a class="card compacto" href="cirurgia-oral-menor.html">Cirurgia oral menor<small>Pré e pós-operatório geral</small></a><a class="card compacto" href="pre-pos-sedacao.html">Sedação: pré e pós<small>Preparo, acompanhante e cuidados de 24 horas</small></a><a class="card compacto" href="botox.html">Botox: pré e pós<small>Toxina botulínica, cuidados antes e depois</small></a><a class="card compacto" href="protese-protocolo.html">Prótese fixa e protocolo<small>Adaptação, higiene e manutenção</small></a><a class="card compacto" href="enxerto-osseo.html">Enxerto ósseo<small>Pré e pós-operatório</small></a><a class="card compacto" href="profilaxia-manutencao.html">Profilaxia e manutenção<small>Limpeza, higiene e retorno periódico</small></a></main><footer>Br Clin · Av. Antônio Coelho de Carvalho, 1191, Central, Macapá · WhatsApp da recepção (96) 98146-3313</footer><script>(function(){var b=document.getElementById('busca-procedimento');function norm(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}b.addEventListener('input',function(){var q=norm(b.value.trim());document.querySelectorAll('a.card').forEach(function(a){a.style.display=(!q||norm(a.textContent).indexOf(q)>-1)?'':'none';});});})();</script></body></html>
