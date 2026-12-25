@@ -1,0 +1,18 @@
+# Nunca versionar dados de paciente, financeiro ou segredos
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.env
+.env
+*.key
+*.pem
+*secret*
+*token*
+*senha*
+*paciente*
+*prontuario*
+*prontuário*
+*financeiro*
+*exame*
+preview-*.jpg
