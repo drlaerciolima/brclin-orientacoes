@@ -51,9 +51,7 @@ header p{margin:0;color:#e8eef4;font-size:.95rem;text-shadow:0 1px 6px rgba(0,0,
   </div>
 </header>
 <main>
-  <div class="aviso">
-    <strong>Aviso:</strong> este documento contém orientações gerais de preparo e cuidados e registra a sua <strong>ciência de leitura</strong>. O Termo de Consentimento Livre e Esclarecido (TCLE) específico do seu caso será assinado no fluxo oficial da clínica antes do procedimento. <strong>Nenhum dado seu é armazenado neste site:</strong> o comprovante é gerado apenas no seu celular e enviado por você pelo WhatsApp para a recepção anexar ao prontuário.
-  </div>
+  <div class="aviso"><strong>Registro de ciência prévia:</strong> ao ler e marcar cada item, você registra que teve acesso antecipado às orientações, aos riscos e aos cuidados deste procedimento e que pôde esclarecer dúvidas antes do atendimento. O comprovante gerado ao final deve ser enviado pelo WhatsApp à recepção, para conferência e anexo ao seu prontuário. Na clínica, a equipe fará o reforço presencial e, quando exigida para o seu caso, colherá a assinatura oficial do Termo de Consentimento Livre e Esclarecido (TCLE). <strong>Nenhum dado é armazenado neste site:</strong> nome, itens marcados e assinatura na tela ficam apenas no seu aparelho até você enviar a mensagem. Medicação, quando houver, somente conforme a receita individual.</div>
 
   <section>
     <h2>Leia e marque cada item</h2>
@@ -79,11 +77,11 @@ header p{margin:0;color:#e8eef4;font-size:.95rem;text-shadow:0 1px 6px rgba(0,0,
 
     <label class="item"><input type="checkbox" data-item="Sinais de alerta"><span><strong>Sinais de alerta (quando acionar a clínica imediatamente):</strong> estou ciente de que devo entrar em contato com a equipe caso apresente sangramento persistente que não cede após compressão com gaze por 30 minutos, dor forte que piora após o 3º dia, febre acima de 38 °C, inchaço acentuado com dificuldade para engolir ou abrir a boca, estalo seguido de dor súbita ou desalinhamento da mordida, ou secreção com mau cheiro.</span></label>
 
-    <label class="item"><input type="checkbox" data-item="Envio do comprovante"><span><strong>Envio do comprovante:</strong> entendo que esta confirmação só tem validade operacional depois de gerada no celular, enviada pelo WhatsApp e confirmada pela recepção, que fará o anexo ao meu prontuário.</span></label>
+    <label class="item"><input type="checkbox" data-item="Envio do comprovante"><span><strong>Registro e envio do comprovante:</strong> declaro que li as orientações item a item e registrarei minha ciência prévia ao enviar o comprovante pelo WhatsApp à recepção, para conferência e anexo ao meu prontuário. Na clínica, receberei o reforço presencial e assinarei o TCLE oficial quando ele for exigido para o meu caso.</span></label>
   </section>
 
   <section>
-    <h2>Comprovante de ciência</h2>
+    <h2>Comprovante de ciência prévia registrada</h2>
     <div class="campo">
       <label for="nome">Nome completo</label>
       <input type="text" id="nome" autocomplete="name" placeholder="Digite seu nome completo">
@@ -99,8 +97,8 @@ header p{margin:0;color:#e8eef4;font-size:.95rem;text-shadow:0 1px 6px rgba(0,0,
       <small>A assinatura fica apenas no seu aparelho e não é enviada nem armazenada pelo site.</small>
     </div>
     <div id="erro"></div>
-    <button type="button" id="enviar">Enviar comprovante no WhatsApp</button>
-    <small>Ao tocar, o WhatsApp abre com a mensagem pronta para a recepção da Br Clin. Confira e envie.</small>
+    <button type="button" id="enviar">Enviar registro de ciência no WhatsApp</button>
+    <small>Ao tocar, o WhatsApp abre com a declaração de leitura item a item pronta para a recepção da Br Clin. Confira e envie para conferência e anexo ao prontuário.</small>
   </section>
 
   <p><a href="index.html">← Voltar às orientações</a></p>
@@ -124,15 +122,15 @@ header p{margin:0;color:#e8eef4;font-size:.95rem;text-shadow:0 1px 6px rgba(0,0,
     var marcadas=caixas.filter(function(c){return c.checked;});
     var erro=document.getElementById('erro');
     if(!nome){erro.textContent='Digite seu nome completo antes de enviar.';erro.style.display='block';return;}
-    if(marcadas.length<caixas.length){erro.textContent='Marque todos os itens de ciência ('+marcadas.length+' de '+caixas.length+' marcados) antes de enviar.';erro.style.display='block';return;}
+    if(marcadas.length<caixas.length){erro.textContent='Marque todos os itens lidos ('+marcadas.length+' de '+caixas.length+' marcados) antes de enviar.';erro.style.display='block';return;}
     erro.style.display='none';
     var agora=new Date();
     var dataHora=agora.toLocaleDateString('pt-BR')+' às '+agora.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
     var itens=marcadas.map(function(c){return '✓ '+c.getAttribute('data-item');}).join('\n');
     var msg='Olá, recepção da Br Clin. Sou '+nome+'.\n\n'
-      +'Li e confirmo ciência das orientações pré e pós-operatórias de Cirurgia de siso (versão 1.0, dezembro de 2026), em '+dataHora+'.\n\n'
-      +'Itens confirmados:\n'+itens+'\n\n'
-      +'Entendo que esta ciência não substitui o TCLE oficial assinado na clínica. Por favor, confirmem o recebimento e anexem este comprovante ao meu prontuário.';
+      +'Declaro que entrei no site da Br Clin, li item a item as orientações pré e pós-operatórias de Cirurgia de siso (versão 1.0, dezembro de 2026), tomei conhecimento dos riscos, cuidados e sinais de alerta descritos, incluindo parestesia e fratura mandibular, e tive oportunidade de esclarecer dúvidas antes do atendimento. Registro esta ciência prévia em '+dataHora+'.\n\n'
+      +'Itens lidos e confirmados:\n'+itens+'\n\n'
+      +'Solicito que a recepção confirme o recebimento e anexe este registro de ciência prévia ao meu prontuário. Na clínica, receberei o reforço presencial das orientações e assinarei o TCLE oficial quando exigido para o meu caso.';
     window.open('https://wa.me/5596981463313?text='+encodeURIComponent(msg),'_blank');
   });
 })();
