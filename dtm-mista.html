@@ -70,12 +70,12 @@ header h1{margin:0 0 .3rem;font-size:1.65rem;line-height:1.2;text-shadow:0 1px 8
   var confirmados=marcadas.length?marcadas.map(function(c){return '✓ '+c.getAttribute('data-item');}).join('\n'):'Nenhum item confirmado neste envio.';
   var duvidasTxt=duvidas.length?'\n\nItens com dúvidas para esclarecer presencialmente:\n'+duvidas.map(function(c){return '• '+c.getAttribute('data-item');}).join('\n'):'';
   var declaracao='Declaro ciência dos itens confirmados acima'+(duvidas.length?' e registro que os itens em branco serão esclarecidos presencialmente antes do início do procedimento':' e comprometo-me a seguir as orientações neles descritas')+'. Solicito que a recepção confirme o recebimento e anexe este registro ao meu prontuário. Se necessário no meu caso, assinarei o termo de consentimento livre e esclarecido na recepção.';
-  var msg='Olá, recepção da Br Clin. Sou '+nome+'.\n\nDeclaro que entrei no site da Br Clin, li item a item as orientações de '+proc+' (versão 1.0, dezembro de 2026), transcritas abaixo como foram apresentadas a mim, incluindo riscos, cuidados, restrições e sinais de alerta, e estou ciente de que poderei esclarecer dúvidas presencialmente com o cirurgião-dentista antes do início do procedimento. Registro esta ciência prévia em '+dataHora+'.\n\nTEXTO INTEGRAL DAS ORIENTAÇÕES LIDAS:\n'+integral+'\n\nItens lidos e confirmados:\n'+confirmados+duvidasTxt+'\n\n'+declaracao;
+  var msg='Olá, recepção. Sou '+nome+'.\n\nDeclaro que entrei no site , li item a item as orientações de '+proc+' (versão 1.0, dezembro de 2026), transcritas abaixo como foram apresentadas a mim, incluindo riscos, cuidados, restrições e sinais de alerta, e estou ciente de que poderei esclarecer dúvidas presencialmente com o cirurgião-dentista antes do início do procedimento. Registro esta ciência prévia em '+dataHora+'.\n\nTEXTO INTEGRAL DAS ORIENTAÇÕES LIDAS:\n'+integral+'\n\nItens lidos e confirmados:\n'+confirmados+duvidasTxt+'\n\n'+declaracao;
   return {nome:nome,proc:proc,dataHora:dataHora,confirmados:confirmados,duvidas:duvidas,declaracao:declaracao,msg:msg};
  }
  document.getElementById('enviar').addEventListener('click',function(){
   var d=dados();if(!d)return;
-  window.open('https://wa.me/5596981463313?text='+encodeURIComponent(d.msg),'_blank');
+  window.open('https://wa.me/5596981383313?text='+encodeURIComponent(d.msg),'_blank');
  });
  document.getElementById('baixar').addEventListener('click',function(){
   var d=dados();if(!d)return;
@@ -83,7 +83,7 @@ header h1{margin:0 0 .3rem;font-size:1.65rem;line-height:1.2;text-shadow:0 1px 8
   if(!assinou){erro.textContent='Desenhe sua assinatura na tela antes de baixar o comprovante com assinatura.';erro.style.display='block';return;}
   var linhas=[];
   function add(t,b){linhas.push({t:t,b:!!b});}
-  add('Br Clin — Comprovante de ciência prévia',true);add('');
+  add('Dr. Laércio Lima — Comprovante de ciência prévia',true);add('');
   add('Nome completo: '+d.nome);add('Procedimento: '+d.proc);add('Versão: 1.0, dezembro de 2026');add('Data e hora: '+d.dataHora);add('');
   add('Itens lidos e confirmados:',true);
   d.confirmados.split('\n').forEach(function(x){add(x);});
