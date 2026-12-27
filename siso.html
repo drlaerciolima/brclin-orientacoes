@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Orientações — Cirurgia de Siso | Br Clin</title>
-<meta name="description" content="Orientações pré e pós-operatórias para cirurgia de siso na Br Clin, Macapá.">
+<title>Orientações — Cirurgia de Siso | Dr. Laércio Lima</title>
+<meta name="description" content="Orientações pré e pós-operatórias para cirurgia de siso na clínica, Macapá.">
 <style>
 :root{--azul:#14304d;--dourado:#b9975b;--fundo:#f7f5f0;--texto:#222;--muted:#5a6570;--borda:#ddd6c8;--verde:#1faa55}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--texto);line-height:1.55}
@@ -47,7 +47,7 @@ header p{margin:0;color:#e8eef4;font-size:.95rem;text-shadow:0 1px 6px rgba(0,0,
 </head>
 <body>
 <header>
-  <div class="topo"><img class="logo" src="assets/logo-brclin-branco.png" alt="Br Clin"></div>
+  <div class="topo"><img class="logo" src="assets/logo-metodo-consciente.png" alt="Método Consciente"></div>
   <div class="hero" style="background-image:url('assets/laercio.jpg');background-position:center 12%">
     <div class="hero-texto"><div class="filete"></div><h1>Orientações pré e pós-operatórias</h1>
   <p>Cirurgia de siso · Versão 1.0 · dezembro de 2026</p></div>
@@ -104,7 +104,7 @@ header p{margin:0;color:#e8eef4;font-size:.95rem;text-shadow:0 1px 6px rgba(0,0,
 
   <p><a href="index.html">← Voltar às orientações</a></p>
 </main>
-<footer>Br Clin · Macapá · Versão 1.0 · dezembro de 2026</footer>
+<footer>Dr. Laércio Lima · CRO-AP 763 · Método Consciente · Versão 1.0 · dezembro de 2026</footer>
 
 <script>
 (function(){
@@ -132,12 +132,12 @@ header p{margin:0;color:#e8eef4;font-size:.95rem;text-shadow:0 1px 6px rgba(0,0,
   var confirmados=marcadas.length?marcadas.map(function(c){return '✓ '+c.getAttribute('data-item');}).join('\n'):'Nenhum item confirmado neste envio.';
   var duvidasTxt=duvidas.length?'\n\nItens com dúvidas para esclarecer presencialmente:\n'+duvidas.map(function(c){return '• '+c.getAttribute('data-item');}).join('\n'):'';
   var declaracao='Declaro ciência dos itens confirmados acima'+(duvidas.length?' e registro que os itens em branco serão esclarecidos presencialmente antes do início do procedimento':' e comprometo-me a seguir as orientações neles descritas')+'. Solicito que a recepção confirme o recebimento e anexe este registro ao meu prontuário. Se necessário no meu caso, assinarei o termo de consentimento livre e esclarecido na recepção.';
-  var msg='Olá, recepção da Br Clin. Sou '+nome+'.\n\nDeclaro que entrei no site da Br Clin, li item a item as orientações de '+proc+' (versão 1.0, dezembro de 2026), transcritas abaixo como foram apresentadas a mim, incluindo riscos, cuidados, restrições e sinais de alerta, e estou ciente de que poderei esclarecer dúvidas presencialmente com o cirurgião-dentista antes do início do procedimento. Registro esta ciência prévia em '+dataHora+'.\n\nTEXTO INTEGRAL DAS ORIENTAÇÕES LIDAS:\n'+integral+'\n\nItens lidos e confirmados:\n'+confirmados+duvidasTxt+'\n\n'+declaracao;
+  var msg='Olá, recepção. Sou '+nome+'.\n\nDeclaro que entrei no site , li item a item as orientações de '+proc+' (versão 1.0, dezembro de 2026), transcritas abaixo como foram apresentadas a mim, incluindo riscos, cuidados, restrições e sinais de alerta, e estou ciente de que poderei esclarecer dúvidas presencialmente com o cirurgião-dentista antes do início do procedimento. Registro esta ciência prévia em '+dataHora+'.\n\nTEXTO INTEGRAL DAS ORIENTAÇÕES LIDAS:\n'+integral+'\n\nItens lidos e confirmados:\n'+confirmados+duvidasTxt+'\n\n'+declaracao;
   return {nome:nome,proc:proc,dataHora:dataHora,confirmados:confirmados,duvidas:duvidas,declaracao:declaracao,msg:msg};
  }
  document.getElementById('enviar').addEventListener('click',function(){
   var d=dados();if(!d)return;
-  window.open('https://wa.me/5596981463313?text='+encodeURIComponent(d.msg),'_blank');
+  window.open('https://wa.me/5596981383313?text='+encodeURIComponent(d.msg),'_blank');
  });
  document.getElementById('baixar').addEventListener('click',function(){
   var d=dados();if(!d)return;
@@ -145,7 +145,7 @@ header p{margin:0;color:#e8eef4;font-size:.95rem;text-shadow:0 1px 6px rgba(0,0,
   if(!assinou){erro.textContent='Desenhe sua assinatura na tela antes de baixar o comprovante com assinatura.';erro.style.display='block';return;}
   var linhas=[];
   function add(t,b){linhas.push({t:t,b:!!b});}
-  add('Br Clin — Comprovante de ciência prévia',true);add('');
+  add('Dr. Laércio Lima — Comprovante de ciência prévia',true);add('');
   add('Nome completo: '+d.nome);add('Procedimento: '+d.proc);add('Versão: 1.0, dezembro de 2026');add('Data e hora: '+d.dataHora);add('');
   add('Itens lidos e confirmados:',true);
   d.confirmados.split('\n').forEach(function(x){add(x);});
